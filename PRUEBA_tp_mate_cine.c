@@ -105,7 +105,9 @@ int main()
     int resp = pedirNumero(1, 2);
     if (resp == 1)
     {
-        seccionCandy(&totalCandy, codigoCandy);
+        // Arreglar esto
+        // 1. Por que se manda total candy?
+        seccionCandy(&totalCandy, codigoCandy); 
     }
 
     mostrarTicket(pelicula, horario, modalidad, cantSeleccionada,
@@ -379,12 +381,15 @@ void elegirMetodoPago(float total, float *totalFinal) {
 
 void seccionCandy(float *totalCandy, char codigo[]) {
     /* Datos del menu como arrays paralelos */
-    char  nombresCandy[5][30] = {
+    char  nombresCandy[8][30] = {
         "Pochoclo chico",
         "Pochoclo grande",
         "Gaseosa 500ml",
         "Combo pochoclo+gaseosa",
-        "Agua mineral"
+        "Agua mineral",
+        "Pepsi",
+        "Coca",
+        "Seven Up"
     };
     float preciosCandy[5] = {1200.0, 1800.0, 900.0, 2400.0, 600.0};
     int   cantidadesCandy[5] = {0, 0, 0, 0, 0};
