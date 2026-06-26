@@ -45,6 +45,8 @@ int cantModalidades[CANTIDAD_PELICULAS] = {3, 2, 3};
 
 int sala[FILAS][COLUMNAS];
 
+
+
 int main()
 {
     /* Activar numeros aleatorios con la hora actual como semilla */
